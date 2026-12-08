@@ -7,7 +7,7 @@
 <h1>Allwinner Technology · 全志科技</h1>
 
 <p>
-  <strong>领先的智能应用处理器 SoC、高性能模拟器件和无线互联芯片设计厂商</strong><br />
+  <strong>卓越的智能应用处理器 SoC、高性能模拟器件和无线互联芯片设计厂商</strong><br />
   <sub>A leading fabless semiconductor company dedicated to smart application processor SoCs, smart analog ICs, and wireless connectivity solutions.</sub>
 </p>
 
