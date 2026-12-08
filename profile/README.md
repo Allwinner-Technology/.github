@@ -1,7 +1,7 @@
 <div align="center">
 
 <picture>
-  <img alt="Allwinner Technology" src="./assets/banner-light.png" width="20%" />
+  <img alt="Allwinner Technology" src="./assets/banner-light.png" width="320" />
 </picture>
 
 <h1>Allwinner Technology · 全志科技</h1>
