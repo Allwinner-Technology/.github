@@ -1,3 +1,80 @@
-## Allwinner Technology
+<div align="center">
 
-Open source software for Allwinner SoCs, maintained by Allwinner Technology Co., Ltd. Enhance Quality of Life Through Value Innovation
+<picture>
+  <img alt="Allwinner Technology" src="./assets/banner-light.png" width="20%" />
+</picture>
+
+<h1>Allwinner Technology · 全志科技</h1>
+
+<p>
+  <strong>领先的智能应用处理器 SoC、高性能模拟器件和无线互联芯片设计厂商</strong><br />
+  <sub>A leading fabless semiconductor company dedicated to smart application processor SoCs, smart analog ICs, and wireless connectivity solutions.</sub>
+</p>
+
+<p>
+  <a href="https://www.allwinnertech.com/">
+    <img src="https://img.shields.io/badge/Official_Website-全志官网-0052D9?style=for-the-badge" alt="Official Website" />
+  </a>
+  <a href="https://developers.allwinnertech.com/">
+    <img src="https://img.shields.io/badge/Developer_Platform-开发者平台-00A870?style=for-the-badge" alt="Developer Platform" />
+  </a>
+  <a href="https://space.bilibili.com/3546861780601772">
+    <img src="https://img.shields.io/badge/Bilibili-全志科技-FB7299?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili" />
+  </a>
+  <a href="https://www.zhihu.com/org/quan-zhi-ke-ji-19">
+    <img src="https://img.shields.io/badge/Zhihu-全志科技-0066FF?style=for-the-badge&logo=zhihu&logoColor=white" alt="Zhihu" />
+  </a>
+</p>
+
+</div>
+
+# Welcome to Allwinner Technology on GitHub
+
+All of Allwinner Technology’s official open-source software, relating to our various series of smart application processor SoCs, is available on this GitHub organization.
+To explore the full range of SoCs and solutions from Allwinner Technology, please visit our [Official Website](https://www.allwinnertech.com/).
+
+## Get Started
+
+To get started with our platforms and solutions, visit the [Allwinner Developer Platform](https://developers.allwinnertech.com/). The Developer Platform provides chip documentation, SDK resources, technical articles, announcements, and developer community support.
+
+<!-- Uncomment and populate the sections below as open-source repositories are published
+
+## Frameworks
+
+Allwinner core development frameworks provide the foundation for building Linux and RTOS applications on Allwinner SoCs.
+
+| Framework | Project |
+|---|---|
+| Linux SDK | [Tina Linux](https://github.com/Allwinner-Technology) |
+| RTOS SDK | [Melis](https://github.com/Allwinner-Technology) |
+
+## Solutions
+
+Allwinner offers ready-to-use software solutions across industrial, automotive, robotics, vision, multimedia, consumer, and AIoT applications.
+
+| Category | Project |
+|---|---|
+| Vision & Multimedia | [Project Name](https://github.com/Allwinner-Technology) |
+| Industrial & Automotive | [Project Name](https://github.com/Allwinner-Technology) |
+| Consumer & AIoT | [Project Name](https://github.com/Allwinner-Technology) |
+
+## AI
+
+Allwinner provides AI-focused toolchains, runtimes, and libraries to enable edge intelligence and neural network acceleration on Allwinner SoCs.
+
+| Category | Project |
+|---|---|
+| Neural Network SDK | [Project Name](https://github.com/Allwinner-Technology) |
+
+-->
+
+## Social Media & Community
+
+Stay up to date with Allwinner Technology’s latest product launches, technical tutorials, and community updates across our official channels.
+
+| Platform | Link |
+|---|---|
+| Official Website | [allwinnertech.com](https://www.allwinnertech.com/) |
+| Developer Platform | [developers.allwinnertech.com](https://developers.allwinnertech.com/) |
+| Bilibili | [Allwinner Technology](https://space.bilibili.com/3546861780601772) |
+| Zhihu | [Allwinner Technology](https://www.zhihu.com/org/quan-zhi-ke-ji-19) |
