@@ -72,9 +72,8 @@ Allwinner provides AI-focused toolchains, runtimes, and libraries to enable edge
 
 Stay up to date with Allwinner Technology’s latest product launches, technical tutorials, and community updates across our official channels.
 
-| Platform | Link |
-|---|---|
-| Official Website | [allwinnertech.com](https://www.allwinnertech.com/) |
-| Developer Platform | [developers.allwinnertech.com](https://developers.allwinnertech.com/) |
-| Bilibili | [Allwinner Technology](https://space.bilibili.com/3546861780601772) |
-| Zhihu | [Allwinner Technology](https://www.zhihu.com/org/quan-zhi-ke-ji-19) |
+- Official Website: [allwinnertech.com](https://www.allwinnertech.com/)
+- Developer Platform: [developers.allwinnertech.com](https://developers.allwinnertech.com/)
+- Bilibili: [Allwinner Technology](https://space.bilibili.com/3546861780601772)
+- Zhihu: [Allwinner Technology](https://www.zhihu.com/org/quan-zhi-ke-ji-19)
+- X: [@allwinnertech]: https://x.com/allwinnertech
