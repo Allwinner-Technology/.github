@@ -77,3 +77,4 @@ Stay up to date with Allwinner Technology’s latest product launches, technical
 - Bilibili: [Allwinner Technology](https://space.bilibili.com/3546861780601772)
 - Zhihu: [Allwinner Technology](https://www.zhihu.com/org/quan-zhi-ke-ji-19)
 - X: [@allwinnertech](https://x.com/allwinnertech)
+- YouTube: [@AllwinnerTechnology](https://www.youtube.com/@AllwinnerTechnology)
