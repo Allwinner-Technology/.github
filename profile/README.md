@@ -8,7 +8,7 @@
 
 <p>
   <strong>卓越的智能应用处理器 SoC、高性能模拟器件和无线互联芯片设计厂商</strong><br />
-  <sub>A leading fabless semiconductor company dedicated to smart application processor SoCs, smart analog ICs, and wireless connectivity solutions.</sub>
+  <sub>An outstanding designer dedicated to intelligent application SoC, high performance analog component and wireless connectivity IC.</sub>
 </p>
 
 <p>
