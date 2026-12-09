@@ -37,6 +37,29 @@ To explore the full range of SoCs and solutions from Allwinner Technology, pleas
 
 To get started with our platforms and solutions, visit the [Allwinner Developer Platform](https://developers.allwinnertech.com/). The Developer Platform provides chip documentation, SDK resources, technical articles, announcements, and developer community support.
 
+## Get SDK
+
+Allwinner SDKs are managed with `repo`. The SDK is hosted under the **Allwinner Technology** GitHub organization,
+All SDK manifests are centralized in the `manifests` repository. Each chip has its own directory.
+
+| SDK | Type | Entry Manifest |
+| --- | --- | --- |
+| V821 | Linux | `v821/default.xml` |
+
+To initialize and synchronize the SDK, run:
+
+```bash
+mkdir tina-sdk
+cd tina-sdk
+
+repo init -u https://github.com/Allwinner-Technology/manifests.git \
+          -b main \
+          -m <chip_name>/default.xml
+
+repo sync
+repo start tina-sdk-dev --all
+```
+
 <!-- Uncomment and populate the sections below as open-source repositories are published
 
 ## Frameworks
