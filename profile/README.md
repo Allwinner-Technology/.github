@@ -101,3 +101,4 @@ Stay up to date with Allwinner Technology’s latest product launches, technical
 - Zhihu: [Allwinner Technology](https://www.zhihu.com/org/quan-zhi-ke-ji-19)
 - 𝕏: [@AllwinnerTech](https://x.com/allwinnertech)
 - YouTube: [@AllwinnerTechnology](https://www.youtube.com/@AllwinnerTechnology)
+- Mail: allwinner-opensource-support@allwinnertech.com
